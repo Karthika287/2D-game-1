@@ -1,56 +1,37 @@
-\# G1748-Monsoon-Bellows
+# G1748 – Monsoon Bellows
 
+## About the Game
+Monsoon Bellows is a 2D browser-based game built using HTML5 Canvas, CSS, and JavaScript. The game combines forge temperature management with a paddy irrigation challenge.
 
+## Objective
+Players must manage airflow and pumping activities to reach the required forge temperature while completing the irrigation challenge.
 
-\## About the Game
+## Game Features
+- Interactive 2D gameplay
+- Forge temperature management
+- Bellows and airflow mechanics
+- Paddy irrigation challenge
+- Score and gameplay feedback
+- Browser-based experience
 
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- HTML5 Canvas
 
+## How to Run
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in a web browser.
+4. Start playing!
 
-G1748-Monsoon-Bellows is a 2D browser-based game built using HTML, CSS, and JavaScript.
+## Project Structure
+- `index.html` – Game page structure
+- `style.css` – Game styling
+- `game.js` – Game functionality and logic
 
-
-
-\## Technologies Used
-
-
-
-\- HTML
-
-\- CSS
-
-\- JavaScript
-
-
-
-\## How to Play
-
-
-
-1\. Download or clone this repository.
-
-2\. Open the project folder.
-
-3\. Open `index.html` in your web browser.
-
-4\. Start playing!
-
-
-
-\## Project Structure
-
-
-
-\- `index.html` - Game structure
-
-\- `style.css` - Game styling
-
-\- `game.js` - Game logic
-
-
-
-\## Author
-
-
-
-Karthika Palanisamy
+## Project
+G1748 – Monsoon Bellows  
+A 2D HTML5 Canvas Game Project.
 
