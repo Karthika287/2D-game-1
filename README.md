@@ -62,4 +62,12 @@ This project is developed using:
 - CSS3 for visual styling and layout.
 - JavaScript for game interactions and functionality.
 - HTML5 Canvas for 2D rendering.
+## Project Structure
 
+```text
+G1748-Monsoon-Bellows/
+│
+├── index.html
+├── style.css
+├── game.js
+└── README.md
