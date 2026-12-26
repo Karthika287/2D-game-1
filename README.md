@@ -53,5 +53,13 @@ Follow the instructions displayed within the game to control the bellows, manage
 - Bellows-based airflow management
 - Resource-based challenges
 - Paddy field irrigation gameplay
-- Browser-based game experience
+- Browser-based game experience.
+
+## Development Technologies
+
+This project is developed using:
+- HTML5 for the webpage structure and canvas.
+- CSS3 for visual styling and layout.
+- JavaScript for game interactions and functionality.
+- HTML5 Canvas for 2D rendering.
 
