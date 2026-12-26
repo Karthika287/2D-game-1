@@ -35,3 +35,8 @@ Players must manage airflow and pumping activities to reach the required forge t
 G1748 – Monsoon Bellows  
 A 2D HTML5 Canvas Game Project.
 
+## Controls
+The game uses keyboard and on-screen interactions to manage its gameplay activities.
+
+Follow the instructions displayed within the game to control the bellows, manage temperature, and complete the irrigation challenge.
+
