@@ -47,3 +47,11 @@ Follow the instructions displayed within the game to control the bellows, manage
 - Monitor the available resources.
 - Complete the game objectives successfully.
 
+## Key Features
+- Simple and interactive 2D interface
+- Temperature monitoring
+- Bellows-based airflow management
+- Resource-based challenges
+- Paddy field irrigation gameplay
+- Browser-based game experience
+
