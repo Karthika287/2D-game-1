@@ -39,7 +39,11 @@ body {
   background-color: #1e293b;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
   display: block;
+  outline: 1px solid rgba(148, 163, 184, 0.2);
+  outline-offset: 3px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
 }
+
 #gameCanvas {
   outline: 1px solid rgba(148, 163, 184, 0.2);
   outline-offset: 3px;
