@@ -40,3 +40,10 @@ The game uses keyboard and on-screen interactions to manage its gameplay activit
 
 Follow the instructions displayed within the game to control the bellows, manage temperature, and complete the irrigation challenge.
 
+## Gameplay Objectives
+- Reach the required forge temperature.
+- Manage airflow using the bellows.
+- Complete the paddy irrigation challenge.
+- Monitor the available resources.
+- Complete the game objectives successfully.
+
